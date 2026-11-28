@@ -1,0 +1,42 @@
+{
+  "name": "श्रीमन्महाभारतम् — Open Scripture Archive",
+  "short_name": "Mahabharata",
+  "description": "Free, open-access, offline-capable Mahabharata study platform covering all 18 Parvas, ~2,000 Sections, Devanagari Sanskrit in 12 scripts, 307 canonical characters with Triguna classification, 18-Day Kurukshetra War tracker, and Study Studio.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "categories": ["books", "education", "reference"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23000000'/%3E%3Ccircle cx='256' cy='256' r='190' fill='none' stroke='%23F59E0B' stroke-width='14' opacity='0.35'/%3E%3Ctext x='256' y='318' text-anchor='middle' font-size='190' font-family='serif' fill='%23F59E0B'%3E%E0%A4%9C%E0%A4%AF%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "18-Day Kurukshetra War",
+      "short_name": "War Tracker",
+      "url": "./index.html#/explore?tab=war"
+    },
+    {
+      "name": "307 Characters & Triguna",
+      "short_name": "Characters",
+      "url": "./index.html#/explore?tab=characters"
+    },
+    {
+      "name": "Jewels of Mahabharata",
+      "short_name": "Jewels",
+      "url": "./index.html#/explore?tab=jewels"
+    },
+    {
+      "name": "Global Search",
+      "short_name": "Search",
+      "url": "./index.html#/search"
+    }
+  ]
+}
